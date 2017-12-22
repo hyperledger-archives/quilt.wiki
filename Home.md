@@ -3,7 +3,6 @@ Hyperledger Quilt is an implementation of the [Interledger Protocol](https://int
 It is a Maven project with numerous sub-modules.
 
 # ILP Core
-
 `ilp-core` is a foundational library for Interledger projects, providing service interfaces and data models. This library also offers codecs for encoding and decoding Interledger objects according to the ASN.1 specifications using OER (Octet Encoding Rules).
 
 For more information about Interledger specifications that underpin this library, please reference 
@@ -32,7 +31,7 @@ Next, add the following Maven dependency:
   <dependency>
     <groupId>org.interledger</groupId>
     <artifactId>java-ilp-core</artifactId>
-    <version>0.7.0-SNAPSHOT</version>
+    <version>0.9.2-SNAPSHOT</version>
   </dependency>
   ...
 </dependencies>
@@ -53,7 +52,7 @@ Next, import this library as a dependency, like this:
 ```
 dependencies {
     ...
-    compile group: 'org.interledger', name: 'java-ilp-core', version: '0.7.0-SNAPSHOT'
+    compile group: 'org.interledger', name: 'java-ilp-core', version: '0.9.2-SNAPSHOT'
     ...
 }
 ```
