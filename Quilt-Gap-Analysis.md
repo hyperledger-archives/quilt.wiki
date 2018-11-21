@@ -3,8 +3,8 @@ This list tracks the supported Interledger functionality in Quilt as compared to
 |Feature | Quilt (Java) | Javascript |
 |:------:|:------------:|:----------:|
 | Packets | | |
-| | <ul><li>[x] ILP Packet</li></ul>        | <ul><li>[x] BTP Packet</li></ul>     |
-| | <ul><li>[x] [BTP Packet](https://github.com/hyperledger/quilt/tree/master/btp-core/src/main/java/org/interledger/btp)</li></ul>        | <ul><li>[x] BTP Packet</li></ul>     |
+| | <ul><li>[x] [ILP Packets](https://github.com/hyperledger/quilt/tree/master/ilp-core/src/main/java/org/interledger/core)</li></ul>        | <ul><li>[x] BTP Packets</li></ul>     |
+| | <ul><li>[x] [BTP Packets](https://github.com/hyperledger/quilt/tree/master/btp-core/src/main/java/org/interledger/btp)</li></ul>        | <ul><li>[x] BTP Packets</li></ul>     |
 | OER Codecs | | |
 | | <ul><li>[x] ILP OER Codec</li></ul>        | <ul><li>[x] ILP OER Codec</li></ul>     |
 | | <ul><li>[x] BTP OER Codec</li></ul>        | <ul><li>[x] BTP OER Codec</li></ul>     |
