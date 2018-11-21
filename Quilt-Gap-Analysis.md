@@ -4,4 +4,5 @@ This list tracks the supported Interledger functionality in Quilt as compared to
 |:-------:|:------------:|:----------:|
 | OER ILP Packet | <li>- []</li>        | <li>- [x]</li>      |
 | OER BTP Packet | <ul><li>[X] &nbsp;</li></ul>        | <ul><li>[ ] &nbsp;</li></ul>     |
+| OER BTP Packet | <ul><li>[X] foo</li></ul>        | <ul><li>[ ] &nbsp;</li></ul>     |
 
