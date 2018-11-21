@@ -1,7 +1,7 @@
 This list tracks the supported Interledger functionality in Quilt as compared to the reference implementation libraries found in the [InterledgerJS](https://github.com/interledgerjs/) project:
 
 | Feature | Quilt (Java) | Javascript |
-|---------|--------------|------------|
+|:-------:|:------------:|:----------:|
 | OER ILP Packet | <li>- []</li>        | <li>- [x]</li>      |
 | OER BTP Packet | <ul><li>[ ] CentOS</li></ul>        | <li>[ ] CentOS</li>   |
 
