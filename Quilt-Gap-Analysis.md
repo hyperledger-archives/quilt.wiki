@@ -2,5 +2,5 @@ This list tracks the supported Interledger functionality in Quilt as opposed to 
 
 | Feature | Quilt (Java) | Javascript |
 |---------|--------------|------------|
-| OER ILP Packet | <ul><li>- []</li>        | <ul><li>- [x]</li>      |
-| OER BTP Packet |  <ul><li>- []</li>        | <ul><li>- [x]</li>      |
+| OER ILP Packet | <li>- []</li>        | <li>- [x]</li>      |
+| OER BTP Packet | <li>- []</li>        | <li>- [x]</li>      |
