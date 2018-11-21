@@ -2,6 +2,6 @@ This list tracks the supported Interledger functionality in Quilt as opposed to 
 
 | Feature | Quilt (Java) | Javascript |
 |---------|--------------|------------|
-| OER     | [ ]          | [/]        |
+| OER     | - [ ]        | - [X]      |
 |         | [-]          |            |
 |         |              |            |
