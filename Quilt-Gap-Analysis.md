@@ -4,7 +4,7 @@ This list tracks the supported Interledger functionality in Quilt as compared to
 |:------:|:------------:|:----------:|
 | Packets | | |
 | | <ul><li>[x] ILP Packet</li></ul>        | <ul><li>[x] BTP Packet</li></ul>     |
-| | <ul><li>[x] BTP Packet</li></ul>        | <ul><li>[x] BTP Packet</li></ul>     |
+| | <ul><li>[x] [BTP Packet](https://github.com/hyperledger/quilt/tree/master/btp-core/src/main/java/org/interledger/btp)</li></ul>        | <ul><li>[x] BTP Packet</li></ul>     |
 | OER Codecs | | |
 | | <ul><li>[x] ILP OER Codec</li></ul>        | <ul><li>[x] ILP OER Codec</li></ul>     |
 | | <ul><li>[x] BTP OER Codec</li></ul>        | <ul><li>[x] BTP OER Codec</li></ul>     |
