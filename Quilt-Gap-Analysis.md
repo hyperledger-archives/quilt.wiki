@@ -8,4 +8,7 @@ This list tracks the supported Interledger functionality in Quilt as compared to
 | OER Codecs | | |
 | | <ul><li>[x] ILP OER Codec</li></ul>        | <ul><li>[x] ILP OER Codec</li></ul>     |
 | | <ul><li>[x] BTP OER Codec</li></ul>        | <ul><li>[x] BTP OER Codec</li></ul>     |
+| BTP Plugins | | |
+| | <ul><li>[x] BTP Client Plugin</li></ul>        | <ul><li>[x] BTP Client Plugin</li></ul>     |
+| | <ul><li>[ ] BTP Server Plugin</li></ul>        | <ul><li>[x] BTP Server Plugin</li></ul>     |
 
