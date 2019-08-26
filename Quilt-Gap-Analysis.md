@@ -1,4 +1,4 @@
-This list tracks the supported Interledger functionality in Quilt as compared to the reference implementation libraries found in the [InterledgerJS](https://github.com/interledgerjs/) project:
+This list tracks the supported Interledger functionality in Quilt as compared to the reference implementation libraries found in the [InterledgerJS](https://github.com/interledgerjs/) and [Interledger-rs](https://github.com/interledger-rs/interledger-rs) projects:
 
 | **Group** | **Feature** | **Java** | **Javascript** | **Rust** |
 |------:|:------:|:------------:|:----------:|:----:|
